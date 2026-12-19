@@ -1,0 +1,34 @@
+{
+  "featured": [1, 2, 3, 4],
+  "top": [1, 2, 3, 4, 5],
+  "titles": [
+    {"id": 1, "title": "Big Buck Bunny", "type": "p", "year": 2008, "mins": 10, "genre": "inf", "rating": "TP",
+     "desc": "Un conejo gigante y tres roedores traviesos protagonizan esta comedia animada de la Blender Foundation.",
+     "video": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+     "poster": "", "backdrops": []},
+    {"id": 2, "title": "Sintel", "type": "p", "year": 2010, "mins": 15, "genre": "dra", "rating": "+13",
+     "desc": "Una joven guerrera recorre un mundo helado en busca de su dragón.",
+     "video": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+     "poster": "", "backdrops": []},
+    {"id": 3, "title": "Tears of Steel", "type": "p", "year": 2012, "mins": 12, "genre": "cif", "rating": "+13",
+     "desc": "En un futuro cercano, un grupo de científicos y soldados intenta salvar a la humanidad de los robots.",
+     "video": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+     "poster": "", "backdrops": []},
+    {"id": 4, "title": "Elephants Dream", "type": "p", "year": 2006, "mins": 11, "genre": "cif", "rating": "TP",
+     "desc": "Dos viajeros recorren una máquina surrealista y gigante.",
+     "video": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+     "poster": "", "backdrops": []},
+    {"id": 5, "title": "Cortos de prueba", "type": "s", "year": 2024, "mins": 1, "genre": "doc", "rating": "TP",
+     "desc": "Serie de ejemplo para probar episodios dentro de Aura. Reemplazala por tu propia serie.",
+     "episodes": [
+       {"title": "Episodio 1", "video": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"},
+       {"title": "Episodio 2", "video": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"},
+       {"title": "Episodio 3", "video": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"}
+     ],
+     "poster": "", "backdrops": []}
+  ],
+  "channels": [
+    {"num": "101", "name": "Canal de prueba", "desc": "Señal HLS de prueba", "stream": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"},
+    {"num": "102", "name": "NASA TV", "desc": "NASA en vivo", "stream": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8"}
+  ]
+}
